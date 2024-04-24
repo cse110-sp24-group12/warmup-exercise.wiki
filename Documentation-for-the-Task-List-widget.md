@@ -1,6 +1,16 @@
-## Features
+## Component
 
-TODO - Talk about the features of this widget (add new task, delete task, accessibility, ...)
+### Purpose
+
+A short paragraph talking about what purpose this component serves and when it can be used
+
+### Requirement
+
+use verbs such as may and might to describe the things that this component should be capable of
+
+### Reasoning behind the choices
+
+Explain the tradeoffs and the reason we made certain decision.
 
 ## Usage
 
