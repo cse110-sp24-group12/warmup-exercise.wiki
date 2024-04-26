@@ -33,4 +33,4 @@ The JSON format must include a specified "title", value for "is_done", as well a
 
 ## Limitations and areas of improvement
 
-There seems to be issues with large quantities of tasks on devices with smaller screens, where the tasks at the bottom of the page get cut off and the title of the page gets cut off.
+There seems to be issues with large quantities of tasks on devices with smaller screens, where the tasks at the bottom of the page get cut off and the title of the page gets cut off. When refreshing, the language selection tool sometimes disappears.
