@@ -14,7 +14,7 @@ We wanted to make sure the user would have the needed features for a todo list, 
 
 ## Usage
 
-```
+```js
 <task-list-widget src="tasks.json"></task-list-widget>
 <script src="script.js"></script>
 ```
@@ -22,7 +22,7 @@ The widget is added to the html in the webpage using the <task-list-widget> tag,
 
 ## Task JSON format
 
-```
+```json
 {
         "title": "Clean the garage",
         "is_done": false,
@@ -33,4 +33,4 @@ The JSON format must include a specified "title", value for "is_done", as well a
 
 ## Limitations and areas of improvement
 
-There seems to be issues with large quantities of tasks, where the tasks at the bottom of the page get cut off and the title of the page gets cut off. Also, we sometimes lose the translation feature when we refresh. 
+There seems to be issues with large quantities of tasks on devices with smaller screens, where the tasks at the bottom of the page get cut off and the title of the page gets cut off.
